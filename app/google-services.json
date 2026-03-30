@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "614066152250",
+    "project_id": "music-player---play-mp3-app",
+    "storage_bucket": "music-player---play-mp3-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614066152250:android:dcc2ceaafc047b1af92603",
+        "android_client_info": {
+          "package_name": "com.musicplayer.mp3.playeroffline"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrsBclWOU_H2p0LK5G7He-1YP1R4U9Nlo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

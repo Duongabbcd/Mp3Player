@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_theme">موضوع اللاعب</string>
+    <string name="use">يستخدم</string>
+
+    <string name="songs">الأغاني</string>
+    <string name="folder">مجلد</string>
+    <string name="albums">الألبومات</string>
+    <string name="artists">الفنانون</string>
+
+    <string name="use_now">استخدم الآن</string>
+    <string name="using">استخدام</string>
+    <string name="unknown_artist">فنان غير معروف</string>
+    <string name="unknown_song">أغنية غير معروفة</string>
+    <string name="favourite">مفضلتي</string>
+    <string name="last_added">آخر إضافة</string>
+    <string name="no_song">لا توجد أغنية هنا</string>
+    <string name="no_folder">لا يوجد مجلد هنا</string>
+    <string name="no_album">لا يوجد ألبوم هنا</string>
+    <string name="no_artist">لا يوجد فنان هنا</string>
+    <string name="no_playlist">لا توجد بيانات هنا</string>
+    <string name="new_playlist">قائمة تشغيل جديدة</string>
+
+    <string name="save">يحفظ</string>
+    <string name="apply">يتقدم</string>
+    <string name="select_language">اختر اللغة</string>
+
+    <string name="delete">يمسح</string>
+    <string name="delete_question">هل تريد حذف %s؟</string>
+    <string name="delete_question_1">تريد إزالة %s من قائمة التشغيل</string>
+    <string name="delete_question_2">هل تريد حذف %s أغنية؟</string>
+    <string name="delete_question_3">هل تريد حذف %s من الأغاني؟</string>
+    <string name="delete_question_4">هل تريد حذف هذه الأغنية؟</string>
+    <string name="delete_question_5">هل تريد حذف هذه الأغاني؟</string>
+    <string name="delete_question_6">هل تريد حذف هذا المجلد؟</string>
+    <string name="delete_question_7">هل تريد حذف هذه المجلدات؟</string>
+
+    <string name="intro_1">الوصول إلى جميع الأغاني المخزنة على جهازك في ثوانٍ</string>
+    <string name="intro_2">قم بتنظيم الأغاني المفضلة لديك في قوائم تشغيل مخصصة بكل سهولة.</string>
+    <string name="intro_3">استمتع بتجربة موسيقية سلسة وغير متصلة بالإنترنت</string>
+
+    <string name="one_song">أغنية</string>
+    <string name="many_songs">الأغاني</string>
+    <string name="one_playlist">قائمة التشغيل</string>
+    <string name="many_playlists">قوائم التشغيل</string>
+    <string name="one_folder">مجلد</string>
+    <string name="many_folders">المجلدات</string>
+    <string name="one_album">الألبوم</string>
+    <string name="many_albums">الألبومات</string>
+    <string name="one_artist">فنان</string>
+    <string name="many_artists">الفنانين</string>
+
+    <string name="search_song_name">ابحث عن اسم الأغنية…</string>
+    <string name="search_playlist_name">البحث عن اسم قائمة التشغيل…</string>
+    <string name="search_folder_name">ابحث عن اسم المجلد…</string>
+    <string name="search_album_name">البحث عن اسم الألبوم…</string>
+    <string name="search_artist_name">ابحث عن اسم الفنان…</string>
+
+    <string name="english">إنجليزي</string>
+    <string name="hindi">الهندية</string>
+    <string name="spanish">الأسبانية</string>
+    <string name="french">فرنسي</string>
+    <string name="arabic">عربي</string>
+    <string name="bengali">البنغالية</string>
+    <string name="russian">الروسية</string>
+    <string name="portuguese">البرتغالية</string>
+    <string name="indonesian">الإندونيسية</string>
+    <string name="german">الألمانية</string>
+    <string name="italian">إيطالي</string>
+    <string name="korean">كوري</string>
+    <string name="language">لغة</string>
+
+    <string name="cancel">يلغي</string>
+    <string name="end">نهاية</string>
+    <string name="title_grant_Permission">منح الإذن</string>
+    <string name="message_grant_Permission">يرجى منح كافة الأذونات اللازمة للوصول إلى الوظائف الإضافية.</string>
+    <string name="goto_setting">انتقل إلى الإعدادات</string>
+    <string name="play_all">العب الكل</string>
+    <string name="no_permission_description">امنح حق الوصول لإدارة وتنظيم وتشغيل الفيديو بسلاسة.</string>
+    <string name="allow_permission">السماح بالإذن</string>
+    <string name="settings">إعدادات</string>
+    <string name="ringtone">تعيين كنغمة رنين</string>
+    <string name="share">يشارك</string>
+    <string name="delete_from_device">حذف من الجهاز</string>
+    <string name="sort">نوع</string>
+
+    <string name="first_sort">من الألف إلى الياء</string>
+    <string name="second_sort">من الياء إلى الألف</string>
+    <string name="third_sort">من الأعلى إلى الأدنى</string>
+    <string name="forth_sort">من المنخفض إلى المرتفع</string>
+    <string name="fifth_sort">من الجديد إلى القديم</string>
+    <string name="sixth_sort">من القديم إلى الجديد</string>
+
+    <string name="select_all">حدد الكل</string>
+    <string name="unselect_all">إلغاء تحديد الكل</string>
+    <string name="selected">مُختار</string>
+    <string name="go_to_artist">اذهب إلى الفنان</string>
+    <string name="add_to_playlist">أضف إلى قائمة التشغيل</string>
+    <string name="speed">سرعة</string>
+    <string name="shuffle">خلط</string>
+    <string name="custom">مخصص</string>
+    <string name="create">يخلق</string>
+
+    <!--    dialog-->
+    <string name="title_must_be_not_empty">يجب ألا يكون العنوان فارغًا</string>
+    <string name="title_is_exist">العنوان موجود</string>
+    <string name="empty_playlist_desc">ابحث عن أغنيتك المفضلة لإضافتها إلى قائمة التشغيل</string>
+    <string name="empty_playlist_desc_1">الرجاء إضافة الأغاني إلى %s</string>
+    <!--    playlist-->
+    <string name="playlist">قائمة التشغيل</string>
+    <string name="create_new_playlist">إنشاء قائمة تشغيل جديدة</string>
+    <string name="delete_playlist">حذف قائمة التشغيل</string>
+    <string name="rename_playlist">إعادة تسمية قائمة التشغيل</string>
+    <string name="edit_playlist">تحرير قائمة التشغيل</string>
+    <string name="enter_playlist_name">أدخل اسم قائمة التشغيل</string>
+    <string name="my_cute_playlist">قائمة التشغيل اللطيفة الخاصة بي</string>
+    <string name="song_added_before">تمت إضافة هذه الأغنية من قبل!</string>
+    <string name="playlist_song_added_before">تمت إضافة هذه الأغاني من قبل!</string>
+    <string name="playlist_added_successfully">تمت الإضافة بنجاح!</string>
+    <string name="clear_my_favourite">مسح المفضلة لدي</string>
+    <string name="add_song_success">إضافة أغنية النجاح</string>
+    <string name="remove_from_playlist">إزالة من قائمة التشغيل</string>
+
+    <string name="time_sleeper_title">إيقاف الموسيقى بعد</string>
+
+    <string name="start">يبدأ</string>
+    <string name="reset">إعادة ضبط</string>
+    <string name="edit">يحرر</string>
+    <string name="name_playlist">اسم قائمة التشغيل</string>
+    <string name="photo">صورة</string>
+    <string name="play">يلعب</string>
+
+    <string name="shuffle_all">خلط الكل</string>
+    <string name="order">طلب</string>
+    <string name="repeat_one">كرر واحد</string>
+    <string name="repeat_all">كرر الكل</string>
+    <string name="rate_us">قيمنا</string>
+</resources>

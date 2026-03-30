@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="songs">Músicas</string>
+    <string name="folder">Pasta</string>
+    <string name="albums">Álbuns</string>
+    <string name="artists">Artistas</string>
+
+    <string name="player_theme">Tema do jogador</string>
+    <string name="use">Usar</string>
+    <string name="rate_us">Avalie-nos</string>
+
+    <string name="use_now">Use agora</string>
+    <string name="using">Usando</string>
+    <string name="unknown_artist">Artista desconhecido</string>
+    <string name="unknown_song">Música desconhecida</string>
+
+    <string name="no_song">Nenhuma música aqui</string>
+    <string name="no_folder">Nenhuma pasta aqui</string>
+    <string name="no_album">Nenhum álbum aqui</string>
+    <string name="no_artist">Nenhum artista aqui</string>
+    <string name="no_playlist">Não há dados aqui</string>
+    <string name="new_playlist">Nova lista de reprodução</string>
+    <string name="save">Salvar</string>
+    <string name="shuffle_all">Embaralhar tudo</string>
+    <string name="order">Ordem</string>
+    <string name="repeat_one">Repita um</string>
+    <string name="repeat_all">Repetir tudo</string>
+
+
+    <string name="favourite">Meu favorito</string>
+    <string name="last_added">Última adição</string>
+
+    <string name="apply">Aplicar</string>
+    <string name="select_language">Selecione o idioma</string>
+    <string name="delete_question_1">Você quer remover %s da lista de reprodução</string>
+    <string name="delete">Excluir</string>
+    <string name="delete_question">Você quer excluir %s?</string>
+    <string name="delete_question_2">Você quer apagar a música %s?</string>
+    <string name="delete_question_3">Você quer apagar %s músicas?</string>
+    <string name="delete_question_4">Você quer apagar esta música?</string>
+    <string name="delete_question_5">Você quer apagar essas músicas?</string>
+    <string name="delete_question_6">Você quer apagar esta pasta?</string>
+    <string name="delete_question_7">Você quer apagar essas pastas?</string>
+
+    <string name="intro_1">Acesse todas as músicas armazenadas no seu dispositivo em segundos</string>
+    <string name="intro_2">Organize seus favoritos em playlists personalizadas com facilidade.</string>
+    <string name="intro_3">Desfrute de uma experiência musical offline suave</string>
+    <string name="empty_playlist_desc_1">Por favor, adicione músicas em %s</string>
+    <string name="one_song">canção</string>
+    <string name="many_songs">canções</string>
+    <string name="one_playlist">LISTA DE REPRODUÇÃO</string>
+    <string name="many_playlists">LISTAS DE REPRODUÇÃO</string>
+    <string name="one_folder">PASTA</string>
+    <string name="many_folders">PASTAS</string>
+    <string name="one_album">ÁLBUM</string>
+    <string name="many_albums">ÁLBUNS</string>
+    <string name="one_artist">ARTISTA</string>
+    <string name="many_artists">ARTISTAS</string>
+
+    <string name="search_song_name">Pesquisar nome da música…</string>
+    <string name="search_playlist_name">Pesquisar nome da playlist…</string>
+    <string name="search_folder_name">Pesquisar nome da pasta…</string>
+    <string name="search_album_name">Pesquisar nome do álbum…</string>
+    <string name="search_artist_name">Pesquisar nome do artista…</string>
+
+    <string name="english">Inglês</string>
+    <string name="hindi">hindi</string>
+    <string name="spanish">Espanhol</string>
+    <string name="french">Francês</string>
+    <string name="arabic">árabe</string>
+    <string name="bengali">bengali</string>
+    <string name="russian">russo</string>
+    <string name="portuguese">Português</string>
+    <string name="indonesian">indonésio</string>
+    <string name="german">Alemão</string>
+    <string name="italian">italiano</string>
+    <string name="korean">coreano</string>
+    <string name="language">Linguagem</string>
+
+    <string name="cancel">Cancelar</string>
+    <string name="end">Fim</string>
+    <string name="title_grant_Permission">Conceder Permissão</string>
+    <string name="message_grant_Permission">Conceda todas as permissões para acessar funcionalidades adicionais.</string>
+    <string name="goto_setting">Ir para configuração</string>
+    <string name="play_all">Tocar tudo</string>
+    <string name="no_permission_description">Conceda acesso para gerenciar, organizar e reproduzir vídeos sem problemas.</string>
+    <string name="allow_permission">Permitir permissão</string>
+    <string name="settings">Configurações</string>
+    <string name="ringtone">Definir como toque</string>
+    <string name="share">Compartilhar</string>
+    <string name="delete_from_device">Excluir do dispositivo</string>
+    <string name="sort">Organizar</string>
+
+    <string name="first_sort">De A a Z</string>
+    <string name="second_sort">De Z a A</string>
+    <string name="third_sort">De alto a baixo</string>
+    <string name="forth_sort">De baixo para alto</string>
+    <string name="fifth_sort">Do novo ao antigo</string>
+    <string name="sixth_sort">Do Velho ao Novo</string>
+
+    <string name="select_all">Selecionar tudo</string>
+    <string name="unselect_all">Desmarcar tudo</string>
+    <string name="selected">Selecionado</string>
+    <string name="go_to_artist">Ir para o artista</string>
+    <string name="add_to_playlist">Adicionar à lista de reprodução</string>
+    <string name="speed">Velocidade</string>
+    <string name="shuffle">Embaralhar</string>
+    <string name="custom">Personalizado</string>
+    <string name="create">Criar</string>
+
+    <!--    dialog-->
+    <string name="title_must_be_not_empty">O título não deve estar vazio</string>
+    <string name="title_is_exist">O título existe</string>
+    <string name="empty_playlist_desc">Encontre sua música favorita para adicionar à playlist</string>
+
+    <!--    playlist-->
+    <string name="playlist">Lista de reprodução</string>
+    <string name="create_new_playlist">Criar nova lista de reprodução</string>
+    <string name="delete_playlist">Excluir lista de reprodução</string>
+    <string name="rename_playlist">Renomear lista de reprodução</string>
+    <string name="edit_playlist">Editar lista de reprodução</string>
+    <string name="enter_playlist_name">Digite o nome da lista de reprodução</string>
+    <string name="my_cute_playlist">Minha playlist fofa</string>
+    <string name="song_added_before">Essa música já foi adicionada antes!</string>
+    <string name="playlist_song_added_before">Essas músicas já foram adicionadas antes!</string>
+    <string name="playlist_added_successfully">Adicionado com sucesso!</string>
+    <string name="clear_my_favourite">Limpar meus favoritos</string>
+    <string name="add_song_success">Adicionar música de sucesso</string>
+    <string name="remove_from_playlist">Remover da lista de reprodução</string>
+
+    <string name="time_sleeper_title">Pare a música depois</string>
+
+    <string name="start">Começar</string>
+    <string name="reset">Reiniciar</string>
+    <string name="edit">Editar</string>
+    <string name="name_playlist">Nome da lista de reprodução</string>
+    <string name="photo">Foto</string>
+    <string name="play">Jogar</string>
+</resources>

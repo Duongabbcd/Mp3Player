@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_theme">प्लेयर थीम</string>
+    <string name="use">उपयोग</string>
+
+    <string name="songs">गीत</string>
+    <string name="folder">फ़ोल्डर</string>
+    <string name="albums">एलबम</string>
+    <string name="artists">कलाकार</string>
+    <string name="rate_us">हमें रेटिंग दें</string>
+    <string name="use_now">अभी उपयोग करें</string>
+    <string name="using">का उपयोग करते हुए</string>
+    <string name="unknown_artist">अज्ञात कलाकार</string>
+    <string name="unknown_song">अज्ञात गीत</string>
+    <string name="save">बचाना</string>
+    <string name="no_song">यहाँ कोई गाना नहीं</string>
+    <string name="no_folder">यहां कोई फ़ोल्डर नहीं है</string>
+    <string name="no_album">यहां कोई एल्बम नहीं है</string>
+    <string name="no_artist">यहाँ कोई कलाकार नहीं है</string>
+    <string name="no_playlist">यहां कोई डेटा नहीं है</string>
+    <string name="new_playlist">नई प्लेलिस्ट</string>
+    <string name="favourite">मेरा पसंदीदा</string>
+    <string name="last_added">अंतिम बार जोड़ा गया</string>
+    <string name="shuffle_all">सभी को शफ़ल करें</string>
+    <string name="order">आदेश</string>
+    <string name="repeat_one">एक दोहराएँ</string>
+    <string name="repeat_all">वापस सब रीपीट करें</string>
+
+    <string name="apply">आवेदन करना</string>
+    <string name="select_language">भाषा चुने</string>
+    <string name="empty_playlist_desc_1">कृपया %s में गाने जोड़ें</string>
+    <string name="delete">मिटाना</string>
+    <string name="delete_question">आप %s को हटाना चाहते हैं?</string>
+    <string name="delete_question_1">आप प्लेलिस्ट से %s हटाना चाहते हैं</string>
+    <string name="delete_question_2">आप %s गाना हटाना चाहते हैं?</string>
+    <string name="delete_question_3">आप %s गाने हटाना चाहते हैं?</string>
+    <string name="delete_question_4">क्या आप यह गाना हटाना चाहते हैं?</string>
+    <string name="delete_question_5">क्या आप ये गाने हटाना चाहते हैं?</string>
+    <string name="delete_question_6">क्या आप यह फ़ोल्डर हटाना चाहते हैं?</string>
+    <string name="delete_question_7">क्या आप इन फ़ोल्डरों को हटाना चाहते हैं?</string>
+
+    <string name="intro_1">अपने डिवाइस पर संग्रहीत सभी गानों तक सेकंडों में पहुँचें</string>
+    <string name="intro_2">अपने पसंदीदा गानों को आसानी से कस्टम प्लेलिस्ट में व्यवस्थित करें।</string>
+    <string name="intro_3">एक सहज, ऑफ़लाइन संगीत अनुभव का आनंद लें</string>
+
+    <string name="one_song">गाना</string>
+    <string name="many_songs">गीत</string>
+    <string name="one_playlist">प्लेलिस्ट</string>
+    <string name="many_playlists">प्लेलिस्ट</string>
+    <string name="one_folder">फ़ोल्डर</string>
+    <string name="many_folders">फ़ोल्डर</string>
+    <string name="one_album">एल्बम</string>
+    <string name="many_albums">एलबम</string>
+    <string name="one_artist">कलाकार</string>
+    <string name="many_artists">कलाकार</string>
+
+    <string name="search_song_name">गीत का नाम खोजें...</string>
+    <string name="search_playlist_name">प्लेलिस्ट का नाम खोजें…</string>
+    <string name="search_folder_name">फ़ोल्डर का नाम खोजें…</string>
+    <string name="search_album_name">एल्बम का नाम खोजें…</string>
+    <string name="search_artist_name">कलाकार का नाम खोजें...</string>
+
+    <string name="english">अंग्रेज़ी</string>
+    <string name="hindi">हिन्दी</string>
+    <string name="spanish">स्पैनिश</string>
+    <string name="french">फ्रेंच</string>
+    <string name="arabic">अरबी</string>
+    <string name="bengali">बंगाली</string>
+    <string name="russian">रूसी</string>
+    <string name="portuguese">पुर्तगाली</string>
+    <string name="indonesian">इन्डोनेशियाई</string>
+    <string name="german">जर्मन</string>
+    <string name="italian">इतालवी</string>
+    <string name="korean">कोरियाई</string>
+    <string name="language">भाषा</string>
+
+    <string name="cancel">रद्द करना</string>
+    <string name="end">अंत</string>
+    <string name="title_grant_Permission">अनुमति प्रदान करें</string>
+    <string name="message_grant_Permission">कृपया अतिरिक्त कार्यक्षमता तक पहुंचने के लिए सभी अनुमतियां प्रदान करें।</string>
+    <string name="goto_setting">सेटिंग पर जाएं</string>
+    <string name="play_all">सभी खेलना</string>
+    <string name="no_permission_description">वीडियो को निर्बाध रूप से प्रबंधित, व्यवस्थित और चलाने के लिए पहुँच प्रदान करें.</string>
+    <string name="allow_permission">अनुमति दें</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="ringtone">रिंगटोन के रूप में सेट करें</string>
+    <string name="share">शेयर करना</string>
+    <string name="delete_from_device">डिवाइस से हटाएं</string>
+    <string name="sort">क्रम से लगाना</string>
+
+    <string name="first_sort">ए से जेड तक</string>
+    <string name="second_sort">ज़ेड से ए तक</string>
+    <string name="third_sort">उच्च से निम्न तक</string>
+    <string name="forth_sort">निम्न से उच्च तक</string>
+    <string name="fifth_sort">नये से पुराने तक</string>
+    <string name="sixth_sort">पुराने से नये तक</string>
+
+    <string name="select_all">सबका चयन करें</string>
+    <string name="unselect_all">सभी को अचयनित करें</string>
+    <string name="selected">चयनित</string>
+    <string name="go_to_artist">कलाकार पर जाएँ</string>
+    <string name="add_to_playlist">प्लेलिस्ट में जोड़ें</string>
+    <string name="speed">रफ़्तार</string>
+    <string name="shuffle">मिश्रण</string>
+    <string name="custom">रिवाज़</string>
+    <string name="create">बनाएं</string>
+
+    <!--    dialog-->
+    <string name="title_must_be_not_empty">शीर्षक खाली नहीं होना चाहिए</string>
+    <string name="title_is_exist">शीर्षक मौजूद है</string>
+    <string name="empty_playlist_desc">प्लेलिस्ट में जोड़ने के लिए अपना पसंदीदा गाना खोजें</string>
+
+    <!--    playlist-->
+    <string name="playlist">प्लेलिस्ट</string>
+    <string name="create_new_playlist">नई प्लेलिस्ट बनाएं</string>
+    <string name="delete_playlist">प्लेलिस्ट हटाएं</string>
+    <string name="rename_playlist">प्लेलिस्ट का नाम बदलें</string>
+    <string name="edit_playlist">प्लेलिस्ट संपादित करें</string>
+    <string name="enter_playlist_name">प्लेलिस्ट का नाम दर्ज करें</string>
+    <string name="my_cute_playlist">मेरी प्यारी प्लेलिस्ट</string>
+    <string name="song_added_before">यह गाना पहले भी जोड़ा जा चुका है!</string>
+    <string name="playlist_song_added_before">ये गाने पहले भी जोड़े गए हैं!</string>
+    <string name="playlist_added_successfully">सफलतापूर्वक जोड़ा गया!</string>
+    <string name="clear_my_favourite">मेरा पसंदीदा साफ़ करें</string>
+    <string name="add_song_success">गीत सफलता जोड़ें</string>
+    <string name="remove_from_playlist">प्लेलिस्ट से हटाएँ</string>
+
+    <string name="time_sleeper_title">इसके बाद संगीत बंद करें</string>
+
+    <string name="start">शुरू</string>
+    <string name="reset">रीसेट करें</string>
+    <string name="edit">संपादन करना</string>
+    <string name="name_playlist">प्लेलिस्ट का नाम बताएँ</string>
+    <string name="photo">तस्वीर</string>
+    <string name="play">खेल</string>
+</resources>

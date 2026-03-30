@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="songs">Canzoni</string>
+    <string name="folder">Cartella</string>
+    <string name="albums">Album</string>
+    <string name="artists">Artisti</string>
+
+    <string name="use_now">Usalo ora</string>
+    <string name="using">Utilizzo</string>
+    <string name="unknown_artist">Artista sconosciuto</string>
+    <string name="unknown_song">Canzone sconosciuta</string>
+    <string name="rate_us">Valutaci</string>
+    <string name="no_song">Nessuna canzone qui</string>
+    <string name="no_folder">Nessuna cartella qui</string>
+    <string name="no_album">Nessun album qui</string>
+    <string name="no_artist">Nessun artista qui</string>
+    <string name="no_playlist">Nessun dato qui</string>
+    <string name="new_playlist">Nuova playlist</string>
+    <string name="empty_playlist_desc_1">Aggiungi brani a %s</string>
+    <string name="apply">Fare domanda a</string>
+    <string name="select_language">Seleziona la lingua</string>
+    <string name="save">Salva</string>
+    <string name="delete">Eliminare</string>
+    <string name="delete_question">Vuoi eliminare %s?</string>
+    <string name="delete_question_1">Vuoi rimuovere %s dalla playlist</string>
+    <string name="delete_question_2">Vuoi eliminare la canzone %s?</string>
+    <string name="delete_question_3">Vuoi eliminare %s brani?</string>
+    <string name="delete_question_4">Vuoi eliminare questa canzone?</string>
+    <string name="delete_question_5">Vuoi eliminare queste canzoni?</string>
+    <string name="delete_question_6">Vuoi eliminare questa cartella?</string>
+    <string name="delete_question_7">Vuoi eliminare queste cartelle?</string>
+
+    <string name="intro_1">Accedi a tutti i brani memorizzati sul tuo dispositivo in pochi secondi</string>
+    <string name="intro_2">Organizza facilmente i tuoi brani preferiti in playlist personalizzate.</string>
+    <string name="intro_3">Goditi un\'esperienza musicale fluida e offline</string>
+
+    <string name="one_song">canzone</string>
+    <string name="many_songs">canzoni</string>
+    <string name="one_playlist">PLAYLIST</string>
+    <string name="many_playlists">PLAYLIST</string>
+    <string name="one_folder">CARTELLA</string>
+    <string name="many_folders">CARTELLE</string>
+    <string name="one_album">ALBUM</string>
+    <string name="many_albums">ALBUM</string>
+    <string name="one_artist">ARTISTA</string>
+    <string name="many_artists">ARTISTI</string>
+
+    <string name="favourite">Il mio preferito</string>
+    <string name="last_added">Ultimo aggiunto</string>
+
+    <string name="search_song_name">Cerca il nome della canzone…</string>
+    <string name="search_playlist_name">Cerca il nome della playlist…</string>
+    <string name="search_folder_name">Cerca nome cartella…</string>
+    <string name="search_album_name">Cerca il nome dell\'album...</string>
+    <string name="search_artist_name">Cerca il nome dell\'artista...</string>
+
+    <string name="english">Inglese</string>
+    <string name="hindi">hindi</string>
+    <string name="spanish">spagnolo</string>
+    <string name="french">francese</string>
+    <string name="arabic">arabo</string>
+    <string name="bengali">bengalese</string>
+    <string name="russian">russo</string>
+    <string name="portuguese">portoghese</string>
+    <string name="indonesian">indonesiano</string>
+    <string name="german">tedesco</string>
+    <string name="italian">Italiano</string>
+    <string name="korean">coreano</string>
+    <string name="language">Lingua</string>
+
+    <string name="cancel">Cancellare</string>
+    <string name="end">FINE</string>
+    <string name="title_grant_Permission">Concedere l\'autorizzazione</string>
+    <string name="message_grant_Permission">Concedi tutte le autorizzazioni per accedere alle funzionalità aggiuntive.</string>
+    <string name="goto_setting">Vai alle impostazioni</string>
+    <string name="play_all">Riproduci tutto</string>
+    <string name="no_permission_description">Concedi l\'accesso per gestire, organizzare e riprodurre video senza problemi.</string>
+    <string name="allow_permission">Consentire l\'autorizzazione</string>
+    <string name="settings">Impostazioni</string>
+    <string name="ringtone">Imposta come suoneria</string>
+    <string name="share">Condividere</string>
+    <string name="delete_from_device">Elimina dal dispositivo</string>
+    <string name="sort">Ordinare</string>
+
+    <string name="first_sort">Dalla A alla Z</string>
+    <string name="second_sort">Dalla Z alla A</string>
+    <string name="third_sort">Dall\'alto al basso</string>
+    <string name="forth_sort">Dal basso all\'alto</string>
+    <string name="fifth_sort">Dal nuovo al vecchio</string>
+    <string name="sixth_sort">Dal vecchio al nuovo</string>
+
+    <string name="select_all">Seleziona tutto</string>
+    <string name="unselect_all">Deseleziona tutto</string>
+    <string name="selected">Selezionato</string>
+    <string name="go_to_artist">Vai all\'artista</string>
+    <string name="add_to_playlist">Aggiungi alla playlist</string>
+    <string name="speed">Velocità</string>
+    <string name="shuffle">Mescolare</string>
+    <string name="custom">Costume</string>
+    <string name="create">Creare</string>
+
+    <!--    dialog-->
+    <string name="title_must_be_not_empty">Il titolo non deve essere vuoto</string>
+    <string name="title_is_exist">Il titolo esiste</string>
+    <string name="empty_playlist_desc">Trova la tua canzone preferita da aggiungere alla playlist</string>
+
+    <!--    playlist-->
+    <string name="playlist">playlist</string>
+    <string name="create_new_playlist">Crea nuova playlist</string>
+    <string name="delete_playlist">Elimina playlist</string>
+    <string name="rename_playlist">Rinomina playlist</string>
+    <string name="edit_playlist">Modifica playlist</string>
+    <string name="enter_playlist_name">Inserisci il nome della playlist</string>
+    <string name="my_cute_playlist">La mia playlist carina</string>
+    <string name="song_added_before">Questa canzone è già stata aggiunta!</string>
+    <string name="playlist_song_added_before">Queste canzoni sono già state aggiunte prima!</string>
+    <string name="playlist_added_successfully">Aggiunto con successo!</string>
+    <string name="clear_my_favourite">Cancella i miei preferiti</string>
+    <string name="add_song_success">Aggiungi il successo della canzone</string>
+    <string name="remove_from_playlist">Rimuovi dalla playlist</string>
+
+    <string name="time_sleeper_title">Interrompere la musica dopo</string>
+
+    <string name="start">Inizio</string>
+    <string name="reset">Reset</string>
+    <string name="edit">Modificare</string>
+    <string name="name_playlist">Nome playlist</string>
+    <string name="photo">Foto</string>
+    <string name="play">Giocare</string>
+
+    <string name="shuffle_all">Mescola tutto</string>
+    <string name="order">Ordine</string>
+    <string name="repeat_one">Ripeti uno</string>
+    <string name="repeat_all">Ripeti tutto</string>
+
+
+    <string name="player_theme">Tema del giocatore</string>
+    <string name="use">Utilizzo</string>
+</resources>

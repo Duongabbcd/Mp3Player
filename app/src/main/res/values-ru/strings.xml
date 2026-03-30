@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources><string name="songs">Песни</string>
+    <string name="folder">Папка</string>
+    <string name="albums">Альбомы</string>
+    <string name="artists">Художники</string>
+
+    <string name="use_now">Использовать сейчас</string>
+    <string name="using">С использованием</string>
+    <string name="unknown_artist">Неизвестный художник</string>
+    <string name="unknown_song">Неизвестная песня</string>
+    <string name="rate_us">Оцените нас</string>
+    <string name="no_song">Здесь нет песни.</string>
+    <string name="no_folder">Здесь нет папки</string>
+    <string name="no_album">Здесь нет альбома</string>
+    <string name="no_artist">Здесь нет художника.</string>
+    <string name="no_playlist">Нет данных</string>
+    <string name="new_playlist">Новый плейлист</string>
+
+    <string name="empty_playlist_desc_1">Пожалуйста, добавьте песни в %s</string>
+    <string name="apply">Применять</string>
+    <string name="select_language">Выберите язык</string>
+    <string name="save">Сохранять</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_question">Вы хотите удалить %s?</string>
+    <string name="delete_question_1">Вы хотите удалить %s из плейлиста</string>
+    <string name="delete_question_2">Вы хотите удалить песню %s?</string>
+    <string name="delete_question_3">Вы хотите удалить %s песен?</string>
+    <string name="delete_question_4">Вы хотите удалить эту песню?</string>
+    <string name="delete_question_5">Вы хотите удалить эти песни?</string>
+    <string name="delete_question_6">Вы хотите удалить эту папку?</string>
+    <string name="delete_question_7">Вы хотите удалить эти папки?</string>
+
+    <string name="favourite">Мой любимый</string>
+    <string name="last_added">Последнее добавление</string>
+
+    <string name="intro_1">Получите доступ ко всем песням, хранящимся на вашем устройстве, за считанные секунды</string>
+    <string name="intro_2">С легкостью организуйте свои любимые композиции в индивидуальные плейлисты.</string>
+    <string name="intro_3">Наслаждайтесь плавным прослушиванием музыки офлайн</string>
+
+    <string name="one_song">песня</string>
+    <string name="many_songs">песни</string>
+    <string name="one_playlist">ПЛЕЙЛИСТ</string>
+    <string name="many_playlists">ПЛЕЙЛИСТЫ</string>
+    <string name="one_folder">ПАПКА</string>
+    <string name="many_folders">ПАПКИ</string>
+    <string name="one_album">АЛЬБОМ</string>
+    <string name="many_albums">АЛЬБОМЫ</string>
+    <string name="one_artist">ХУДОЖНИК</string>
+    <string name="many_artists">ХУДОЖНИКИ</string>
+
+    <string name="search_song_name">Поиск названия песни…</string>
+    <string name="search_playlist_name">Поиск имени плейлиста…</string>
+    <string name="search_folder_name">Имя папки поиска…</string>
+    <string name="search_album_name">Поиск по названию альбома…</string>
+    <string name="search_artist_name">Поиск имени исполнителя…</string>
+
+    <string name="english">Английский</string>
+    <string name="hindi">хинди</string>
+    <string name="spanish">испанский</string>
+    <string name="french">Французский</string>
+    <string name="arabic">арабский</string>
+    <string name="bengali">бенгальский</string>
+    <string name="russian">Русский</string>
+    <string name="portuguese">португальский</string>
+    <string name="indonesian">индонезийский</string>
+    <string name="german">немецкий</string>
+    <string name="italian">итальянский</string>
+    <string name="korean">корейский</string>
+    <string name="language">Язык</string>
+
+    <string name="cancel">Отмена</string>
+    <string name="end">Конец</string>
+    <string name="title_grant_Permission">Предоставить разрешение</string>
+    <string name="message_grant_Permission">Пожалуйста, предоставьте все разрешения для доступа к дополнительным функциям.</string>
+    <string name="goto_setting">Перейти к настройкам</string>
+    <string name="play_all">Играть все</string>
+    <string name="no_permission_description">Предоставьте доступ для удобного управления, организации и воспроизведения видео.</string>
+    <string name="allow_permission">Разрешить разрешение</string>
+    <string name="settings">Настройки</string>
+    <string name="ringtone">Установить как рингтон</string>
+    <string name="share">Делиться</string>
+    <string name="delete_from_device">Удалить с устройства</string>
+    <string name="sort">Сортировать</string>
+
+    <string name="first_sort">От А до Я</string>
+    <string name="second_sort">От Я до А</string>
+    <string name="third_sort">От высокого к низкому</string>
+    <string name="forth_sort">От низкого к высокому</string>
+    <string name="fifth_sort">От нового к старому</string>
+    <string name="sixth_sort">От старого к новому</string>
+
+    <string name="select_all">Выбрать все</string>
+    <string name="unselect_all">Отменить выбор всех</string>
+    <string name="selected">Выбрано</string>
+    <string name="go_to_artist">Перейти к художнику</string>
+    <string name="add_to_playlist">Добавить в плейлист</string>
+    <string name="speed">Скорость</string>
+    <string name="shuffle">Перемешать</string>
+    <string name="custom">Обычай</string>
+    <string name="create">Создавать</string>
+
+    <!--    dialog-->
+    <string name="title_must_be_not_empty">Заголовок не должен быть пустым</string>
+    <string name="title_is_exist">Название существует</string>
+    <string name="empty_playlist_desc">Найдите свою любимую песню и добавьте ее в плейлист</string>
+
+    <!--    playlist-->
+    <string name="playlist">Плейлист</string>
+    <string name="create_new_playlist">Создать новый плейлист</string>
+    <string name="delete_playlist">Удалить плейлист</string>
+    <string name="rename_playlist">Переименовать плейлист</string>
+    <string name="edit_playlist">Изменить плейлист</string>
+    <string name="enter_playlist_name">Введите название плейлиста</string>
+    <string name="my_cute_playlist">Мой милый плейлист</string>
+    <string name="song_added_before">Эта песня уже была добавлена ​​ранее!</string>
+    <string name="playlist_song_added_before">Эти песни уже были добавлены ранее!</string>
+    <string name="playlist_added_successfully">Успешно добавлено!</string>
+    <string name="clear_my_favourite">Очистить избранное</string>
+    <string name="add_song_success">Добавить песню успеха</string>
+    <string name="remove_from_playlist">Удалить из плейлиста</string>
+
+    <string name="time_sleeper_title">Остановите музыку после</string>
+
+    <string name="start">Начинать</string>
+    <string name="reset">Перезагрузить</string>
+    <string name="edit">Редактировать</string>
+    <string name="name_playlist">Имя плейлиста</string>
+    <string name="photo">Фото</string>
+    <string name="play">Играть</string>
+
+    <string name="shuffle_all">Перемешать все</string>
+    <string name="order">Заказ</string>
+    <string name="repeat_one">Повторить один</string>
+    <string name="repeat_all">Повторить все</string>
+
+
+    <string name="player_theme">Тема плеера</string>
+    <string name="use">Использовать</string></resources>

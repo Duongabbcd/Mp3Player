@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_theme">Tema pemain</string>
+    <string name="use">Menggunakan</string>
+
+    <string name="songs">Lagu</string>
+    <string name="folder">Map</string>
+    <string name="albums">Album</string>
+    <string name="artists">Seniman</string>
+    <string name="rate_us">Beri penilaian pada kami</string>
+    <string name="use_now">Gunakan sekarang</string>
+    <string name="using">Menggunakan</string>
+    <string name="unknown_artist">Artis tidak dikenal</string>
+    <string name="unknown_song">Lagu tidak diketahui</string>
+    <string name="save">Menyimpan</string>
+    <string name="no_song">Tidak ada lagu di sini</string>
+    <string name="no_folder">Tidak ada folder di sini</string>
+    <string name="no_album">Tidak ada album di sini</string>
+    <string name="no_artist">Tidak ada artis di sini</string>
+    <string name="no_playlist">Tidak ada data di sini</string>
+    <string name="new_playlist">Daftar Putar Baru</string>
+    <string name="shuffle_all">Kocok semuanya</string>
+    <string name="order">Memesan</string>
+    <string name="repeat_one">Ulangi Satu</string>
+    <string name="repeat_all">Ulangi Semua</string>
+    <string name="favourite">favorit saya</string>
+    <string name="last_added">Terakhir ditambahkan</string>
+
+    <string name="apply">Menerapkan</string>
+    <string name="empty_playlist_desc_1">Silakan tambahkan lagu ke %s</string>
+    <string name="select_language">Pilih Bahasa</string>
+    <string name="delete">Menghapus</string>
+    <string name="delete_question">Anda ingin menghapus %s?</string>
+    <string name="delete_question_1">Anda ingin menghapus %s dari daftar putar</string>
+    <string name="delete_question_2">Anda ingin menghapus lagu %s?</string>
+    <string name="delete_question_3">Anda ingin menghapus %s lagu?</string>
+    <string name="delete_question_4">Anda ingin menghapus lagu ini?</string>
+    <string name="delete_question_5">Anda ingin menghapus lagu-lagu ini?</string>
+    <string name="delete_question_6">Anda ingin menghapus folder ini?</string>
+    <string name="delete_question_7">Anda ingin menghapus folder ini?</string>
+
+    <string name="intro_1">Akses semua lagu yang tersimpan di perangkat Anda dalam hitungan detik</string>
+    <string name="intro_2">Atur favorit Anda ke dalam daftar putar khusus dengan mudah.</string>
+    <string name="intro_3">Nikmati pengalaman musik offline yang lancar</string>
+
+    <string name="one_song">lagu</string>
+    <string name="many_songs">lagu</string>
+    <string name="one_playlist">DAFTAR PUTAR</string>
+    <string name="many_playlists">DAFTAR PUTAR</string>
+    <string name="one_folder">MAP</string>
+    <string name="many_folders">MAPEL</string>
+    <string name="one_album">ALBUM</string>
+    <string name="many_albums">ALBUM</string>
+    <string name="one_artist">ARTIS</string>
+    <string name="many_artists">SENIMAN</string>
+
+    <string name="search_song_name">Cari nama lagu…</string>
+    <string name="search_playlist_name">Cari nama daftar putar…</string>
+    <string name="search_folder_name">Cari nama folder…</string>
+    <string name="search_album_name">Cari nama album…</string>
+    <string name="search_artist_name">Cari nama artis…</string>
+
+    <string name="english">Bahasa inggris</string>
+    <string name="hindi">Hindi</string>
+    <string name="spanish">Spanyol</string>
+    <string name="french">Perancis</string>
+    <string name="arabic">Arab</string>
+    <string name="bengali">Benggala</string>
+    <string name="russian">Rusia</string>
+    <string name="portuguese">Portugis</string>
+    <string name="indonesian">Indonesia</string>
+    <string name="german">Jerman</string>
+    <string name="italian">Italia</string>
+    <string name="korean">Korea</string>
+    <string name="language">Bahasa</string>
+
+    <string name="cancel">Membatalkan</string>
+    <string name="end">Akhir</string>
+    <string name="title_grant_Permission">Memberikan Izin</string>
+    <string name="message_grant_Permission">Harap berikan semua izin untuk mengakses fungsionalitas tambahan.</string>
+    <string name="goto_setting">Buka pengaturan</string>
+    <string name="play_all">Mainkan semuanya</string>
+    <string name="no_permission_description">Berikan akses untuk mengelola, mengatur, dan memutar video dengan mudah.</string>
+    <string name="allow_permission">Izinkan izin</string>
+    <string name="settings">Pengaturan</string>
+    <string name="ringtone">Tetapkan sebagai nada dering</string>
+    <string name="share">Membagikan</string>
+    <string name="delete_from_device">Hapus dari perangkat</string>
+    <string name="sort">Menyortir</string>
+
+    <string name="first_sort">Dari A sampai Z</string>
+    <string name="second_sort">Dari Z sampai A</string>
+    <string name="third_sort">Dari Tinggi ke Rendah</string>
+    <string name="forth_sort">Dari Rendah ke Tinggi</string>
+    <string name="fifth_sort">Dari Baru ke Lama</string>
+    <string name="sixth_sort">Dari Lama ke Baru</string>
+
+    <string name="select_all">Pilih semua</string>
+    <string name="unselect_all">Batalkan pilihan semua</string>
+    <string name="selected">Terpilih</string>
+    <string name="go_to_artist">Pergi ke artis</string>
+    <string name="add_to_playlist">Tambahkan ke daftar putar</string>
+    <string name="speed">Kecepatan</string>
+    <string name="shuffle">Acak</string>
+    <string name="custom">Kebiasaan</string>
+    <string name="create">Membuat</string>
+
+    <!--    dialog-->
+    <string name="title_must_be_not_empty">Judul tidak boleh kosong</string>
+    <string name="title_is_exist">Judulnya ada</string>
+    <string name="empty_playlist_desc">Temukan lagu favorit Anda untuk ditambahkan ke daftar putar</string>
+
+    <!--    playlist-->
+    <string name="playlist">Daftar Putar</string>
+    <string name="create_new_playlist">Buat Daftar Putar Baru</string>
+    <string name="delete_playlist">Hapus daftar putar</string>
+    <string name="rename_playlist">Ubah Nama Daftar Putar</string>
+    <string name="edit_playlist">Edit Daftar Putar</string>
+    <string name="enter_playlist_name">Masukkan nama daftar putar</string>
+    <string name="my_cute_playlist">Daftar Putar Lucuku</string>
+    <string name="song_added_before">Lagu ini telah ditambahkan sebelumnya!</string>
+    <string name="playlist_song_added_before">Lagu-lagu ini telah ditambahkan sebelumnya!</string>
+    <string name="playlist_added_successfully">Berhasil ditambahkan!</string>
+    <string name="clear_my_favourite">Hapus Favorit Saya</string>
+    <string name="add_song_success">Tambahkan lagu sukses</string>
+    <string name="remove_from_playlist">Hapus dari daftar putar</string>
+
+    <string name="time_sleeper_title">Hentikan musik setelah</string>
+
+    <string name="start">Awal</string>
+    <string name="reset">Mengatur ulang</string>
+    <string name="edit">Sunting</string>
+    <string name="name_playlist">Nama daftar putar</string>
+    <string name="photo">Foto</string>
+    <string name="play">Bermain</string>
+</resources>
